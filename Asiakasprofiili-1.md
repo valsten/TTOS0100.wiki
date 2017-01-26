@@ -1,16 +1,12 @@
-# Profiili X
+# Profiili 1
 
 Keksi näitä lisää!
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Governor_of_Florida_Jeb_Bush_at_Southern_Republican_Leadership_Conference_May_2015_by_Michael_Vadon_16.jpg/226px-Governor_of_Florida_Jeb_Bush_at_Southern_Republican_Leadership_Conference_May_2015_by_Michael_Vadon_16.jpg)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
+  * John Doe
+  * John on 60 vuotias opiskelija. 
+  * Johnin valmistuminen on pitkittynyt "hieman". Hän on yrittänyt päästä kunnanvaltuustoon monta vuotta käynnistääkseen poliittisen uransa, ja hän harrastaa golffausta. Hän asuu Kortepohjassa yksiössä.
   * Arvo: Uskalikot, vaikuttajat
 
 
