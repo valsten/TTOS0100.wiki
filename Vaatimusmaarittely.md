@@ -33,6 +33,7 @@ Joku ukko kai
 
 ## Asiakastarina
 
+Opiskelija lataa oman opinnäytetyönsä ohjelmaan. Opettajaohjaajat näkevät opinnäytetyön ohjelmassa ja kommentoivat mielipiteensä tms. siihen. Kommentit latautuvat ohjelmaan ja opiskelija muokkaa opinnäytetyötään niiden mukaan. Kun opettajaohjaajat ja opiskelija ovat sitä mieltä, että työ on valmis niin opettajat "julkaisevat" sen, jolloin tilaaja, vertaisopiskelija ja opettajaohjaajat arvioivat sen. Kun kaikki arviot on tehty, julkaistaan ne opiskelijalle nähtäväksi. 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
