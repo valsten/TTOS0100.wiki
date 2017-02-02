@@ -36,6 +36,11 @@ Joku ukko kai
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+### 1. Opettajaohjaaja
+### 2. Opettajaohjaaja
+### Opiskelija
+### Vertaisopiskelija
+### Tilaaja
 
 ## Sidosryhmäkuva (Stakeholder map)
 
