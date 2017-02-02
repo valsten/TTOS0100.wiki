@@ -21,7 +21,7 @@
 
 ### Palvelukuvaus
 
-
+Opinnäytetyön arviointiohjelma.
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -52,9 +52,12 @@ Antaa arvosanan toisen opiskelijan opinnäytetyöstä.
 
 Tilaa opinnäytetyön ja antaa valmiista työstä arvosanan.
 
+**Pahis**
+
+Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa hyväkseen.
+
 
 ## Sidosryhmäkuva (Stakeholder map)
-
 
 ![](https://i.imgur.com/LM7Luia.png)
 
