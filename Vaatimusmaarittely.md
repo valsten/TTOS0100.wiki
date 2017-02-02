@@ -37,15 +37,19 @@ Joku ukko kai
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 **1. Opettajaohjaaja & 2. Opettajaohjaaja**
+
 Opettajaohjaajat tarkastavat opiskelijan opinnäytetyön ennen lopullisen version lähettämistä. He myös auttavat opiskelijaa opinnäyteyön tekemisessä.
 
 **Opiskelija**
+
 Tekee opinnäytetyön.
 
 **Vertaisopiskelija**
+
 Antaa arvosanan toisen opiskelijan opinnäytetyöstä.
 
 **Tilaaja**
+
 Tilaa opinnäytetyön ja antaa valmiista työstä arvosanan.
 
 
