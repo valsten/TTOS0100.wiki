@@ -63,7 +63,7 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ## Asiakaspolku (Customer Journey)
 
-
+![](https://i.imgur.com/kzT62uR.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
