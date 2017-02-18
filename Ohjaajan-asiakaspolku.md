@@ -1,4 +1,4 @@
 # Ohjaajan asiakaspolku:
 
 
-![](http://i.imgur.com/Bn8K4Yl.png)
+![](http://i.imgur.com/oX9b5J0.png)
