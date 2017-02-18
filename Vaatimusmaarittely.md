@@ -77,13 +77,9 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Englanninkielinen käyttöliittymä](https://github.com/valsten/TTOS0100/wiki/Ominaisuus1) | | |
-| [Helppokäyttöisyys](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Värisokeille ystävällinen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Englanninkielinen käyttöliittymä](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-1) | | |
+| [Helppokäyttöisyys](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-2) | | |
+| [Värisokeille ystävällinen](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-3) | | |
 
 
 
