@@ -2,7 +2,7 @@
 
 Keksi näitä lisää!
 
-![](http://i.imgur.com/yCg4uIy.jpg)
+![](http://i.imgur.com/5RO5rSd.jpg)
 
   * Eemeli Hertto
   * John on 21 vuotias opiskelija. 
