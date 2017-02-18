@@ -2,7 +2,7 @@
 
 Keksi näitä lisää!
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Governor_of_Florida_Jeb_Bush_at_Southern_Republican_Leadership_Conference_May_2015_by_Michael_Vadon_16.jpg/226px-Governor_of_Florida_Jeb_Bush_at_Southern_Republican_Leadership_Conference_May_2015_by_Michael_Vadon_16.jpg)
+![](http://i.imgur.com/yCg4uIy.jpg)
 
   * Eemeli Hertto
   * John on 21 vuotias opiskelija. 
