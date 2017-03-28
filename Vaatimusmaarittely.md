@@ -19,15 +19,15 @@
 
 ### Palvelukuvaus
 
-Opinnäytetyön arviointiohjelma.
+Opinnäytetyön arviointiohjelma, jotta opinnäytetöitä ei tarvitsisi enää pallotella papereina, ja ne olisi kaikki yhdessä paikassa.
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Karo Saharinen
+Tilaajana toimi Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-Joku ukko kai
+Toimittajana toimi JAMK:in opiskelija Valtteri Stenholm
 
 ## Asiakastarina
 
