@@ -147,8 +147,8 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 ## Testitapaukset
 
 * [Testitapaus 1 (Tietojen muuto ASIO:ssa)](https://github.com/valsten/TTOS0100/wiki/Testitapaus-1)
-* [Testitapaus 2 (Arvointi koodilla)][https://github.com/valsten/TTOS0100/wiki/Testitapaus-2)
-* [Testitapaus 3 (Koodilla arvoinnin jättäminen kesken)][https://github.com/valsten/TTOS0100/wiki/Testitapaus-3)
+* [Testitapaus 2 (Arvointi koodilla)](https://github.com/valsten/TTOS0100/wiki/Testitapaus-2)
+* [Testitapaus 3 (Koodilla arvoinnin jättäminen kesken)](https://github.com/valsten/TTOS0100/wiki/Testitapaus-3)
 * [Testitapaus 4 (Kielenvaihto)](https://github.com/valsten/TTOS0100/wiki/Testitapaus-4)
 * [Testitapaus 5 (Ilmoituksen lähettäminen)](https://github.com/valsten/TTOS0100/wiki/Testitapaus-5)
 
