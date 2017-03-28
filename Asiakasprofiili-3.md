@@ -1,7 +1,5 @@
 # Profiili 3
 
-Keksi näitä lisää!
-
 ![](https://pbs.twimg.com/profile_images/700753841495486464/aJgO79C9.png)
 
   * Arno Hukka
