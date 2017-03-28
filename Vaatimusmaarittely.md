@@ -68,7 +68,7 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 
 ## Palvelu MockUp-prototyyppi
-
+[Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_BGapK15eTDtpignCrbJbHBbAf5GmRHTU.1490727579580)
 
 
 
