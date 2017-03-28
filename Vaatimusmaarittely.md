@@ -69,9 +69,11 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://i.imgur.com/sq7wPm6.png)
+### [Ohjaajan asiakaspolku](Ohjaajan-asiakaspolku)
+### [Opiskelijan asiakaspolku](Opiskelijan-asiakaspolku)
 
 ----------
+### Yleinen asiakaspolku:
 
 ![](http://i.imgur.com/BFOstLl.png)
 
