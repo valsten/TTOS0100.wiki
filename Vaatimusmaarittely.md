@@ -64,8 +64,8 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ## Asiakaspolku (Customer Journey)
 
+![](http://i.imgur.com/37DxuIh.png)
 ![](http://i.imgur.com/BFOstLl.png)
-
 
 ## Palvelu MockUp-prototyyppi
 [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_BGapK15eTDtpignCrbJbHBbAf5GmRHTU.1490727579580)
