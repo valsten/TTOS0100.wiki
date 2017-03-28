@@ -64,7 +64,9 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://i.imgur.com/37DxuIh.png)
+![](http://i.imgur.com/iD5If4i.png)
+
+
 ![](http://i.imgur.com/BFOstLl.png)
 
 ## Palvelu MockUp-prototyyppi
