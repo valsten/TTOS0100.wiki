@@ -64,7 +64,7 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://i.imgur.com/iD5If4i.png)
+![](http://i.imgur.com/sq7wPm6.png)
 
 
 ![](http://i.imgur.com/BFOstLl.png)
