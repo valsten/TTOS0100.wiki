@@ -89,72 +89,36 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 
 
-## Julkaisun suunnitelma
+## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| Id | Vaatimus|
+|:-:|:-:|
+| TV001 | Järjestelmä ilmoittaa kun uusi versio opinnäytetyöstä palautetaan|
+| TV002 | Järjestelmä ilmoittaa kun arvio on valmis |
+| TV003 | Järjestelmää ei voi käyttää ilman tunnistautumista |
+| TV004 | Järjestelmän kieltä pitää pystyä muuttamaan |
+| TV005 | Arvioinnin voi jättää kesken ja jatkaa myöhemmin |
+| TV006 | Arvioinnin voi tehdä ilman kirjaututumista |
+| TV007 | Opinnäytetyön arvioijia pitää pystyä vaihtamaan |
+| TV008 | Opinnäytetyö pitää pystyä poistamaan kokonaan |
+| TV009 | Opinnäytetyön vanhoja versioita pitää pystyä käyttämään |
 
+### Tietoturva?
 
-# Palvelun/ohjelmiston arkkitehtuuri 
+| Id | Vaatimus|
+|:-:|:-:|
+|ETV001TT| Pitää käyttää salattua yhteyttä (HTTPS) |
+|ETV002TT| Mahdollisuus kaksivaiheiseen tunnistautumiseen (suositellaan) |
+|ETV003TT| Omien tietojen muutto vain JAMK:in verkon kautta |
+|ETV004TT| Lopullisen version palautus vain JAMK:in verkon kautta |
 
-### Yleinen sijoittelunäkymä (Deployment diagram )
+### Suorituskyky?
 
+| Id | Vaatimus|
+|:-:|:-:|
+|ETV001SK| Pitää toimia myös vanhemmilla tietokoneilla |
 
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
-
-
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+### Luotettavuus?
+| Id | Vaatimus|
+|:-:|:-:|
+|ETV001L| Palvelun tulee ottaa backuppeja säännöllisin väliajoin. |
