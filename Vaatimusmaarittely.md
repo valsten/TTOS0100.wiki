@@ -12,7 +12,7 @@
 * [Palvelu MockUp](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Yleiset toiminnalliset vaatimukset](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
-* [Testaus ja laadunvarmistus]()
+* [Testitapaukset](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#testitapaukset)
 
 ## Johdatus
 
