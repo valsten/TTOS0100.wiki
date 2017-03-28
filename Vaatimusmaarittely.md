@@ -69,6 +69,10 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ![](http://i.imgur.com/BFOstLl.png)
 
+## Touchpoint
+
+![](http://i.imgur.com/ucQc9ux.png)
+
 ## Palvelu MockUp-prototyyppi
 [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_BGapK15eTDtpignCrbJbHBbAf5GmRHTU.1490727579580)
 
