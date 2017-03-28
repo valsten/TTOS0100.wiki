@@ -1,7 +1,5 @@
 # Profiili 4
 
-Keksi näitä lisää!
-
 ![](http://i.imgur.com/t5x8GKB.png)
 
   * Jack Austin
