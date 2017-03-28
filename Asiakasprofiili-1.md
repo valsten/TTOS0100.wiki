@@ -1,7 +1,5 @@
 # Profiili 1
 
-Keksi näitä lisää!
-
 ![](http://i.imgur.com/5RO5rSd.jpg)
 
   * Eemeli Hertto
