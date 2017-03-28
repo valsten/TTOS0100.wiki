@@ -8,6 +8,7 @@
 * [Sidosryhmäkuva](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Touchpoint](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#touchpoint)
+* [Use Case](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#use-case)
 * [Palvelu MockUp](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Yleiset toiminnalliset vaatimukset](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
