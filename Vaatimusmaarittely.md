@@ -2,19 +2,16 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
+* [Johdatus](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#johdatus)
+* [Asiakastarina](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#asiakastarina)
+* [Sidosryhmät ja Profiilikuvaukset](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+* [Sidosryhmäkuva](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
+* [Asiakaspolku](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#asiakaspolku-customer-journey)
+* [Touchpoint](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#touchpoint)
+* [Palvelu MockUp](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
+* [Yleiset toiminnalliset vaatimukset](https://github.com/valsten/TTOS0100/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Testaus ja laadunvarmistus]()
-* [Lähteet]()
 
 ## Johdatus
 
