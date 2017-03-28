@@ -82,6 +82,10 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_BGapK15eTDtpignCrbJbHBbAf5GmRHTU.1490727579580)
 
 
+## Use Case
+
+peppu
+
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
