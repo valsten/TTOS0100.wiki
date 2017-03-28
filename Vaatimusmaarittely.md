@@ -101,9 +101,9 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 | Ominaisuus |
 | :-: |
-| [Englanninkielinen käyttöliittymä](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-1) |
+| [Kielenvaihto](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-1) |
 | [Arviointi ilman kirjautumista](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-2) |
-| [Värisokeille ystävällinen](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-3) |
+| [Kirjautuminen ASIO tunnuksilla](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-3) |
 
 
 
