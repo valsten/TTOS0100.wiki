@@ -120,6 +120,7 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 | TV007 | Opinnäytetyön arvioijia pitää pystyä vaihtamaan |
 | TV008 | Opinnäytetyö pitää pystyä poistamaan kokonaan |
 | TV009 | Opinnäytetyön vanhoja versioita pitää pystyä käyttämään |
+| TV010 | Järjestelmä ilmoittaa kun työn voi arvoida |
 
 ### Tietoturva?
 
