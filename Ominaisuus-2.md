@@ -1,61 +1,24 @@
-# Helppokäyttöisyys
+# Arviointi ilman kirjautumista
 
 * Ominaisuuden vastuuhenkilö: Rosa Luxemburg
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Hyväksytty
 
 ### Kuvaus
 
-Käyttöliittymän täytyy olla helppokäyttöinen, jotta myös vanhemmat ihmiset osaavat käyttää sitä.
+Kaikilla arvioijilla ei välttämättä ole tunnuksia jolla voisi kirjautua JAMK:in verkkoon, joten pitää olla mahdollisuus lähettää koodi millä pääsee arvoimaan jotakin työtä.
 
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+## Käyttötapaus
+Työn tilaajalla ei ole tunnuksia, joilla voisi kirjautua palveluun, joten hänelle annetaan koodi jolla pystyy tunnistautua käyttämään palvelua.
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+## User story
+ * [Juuso Jokunen](Asiakasprofiili-6) on tilannut työn jota opiskelija tekee opinnäytetyönä. Hänellä ei ole tunnuksia kirjautua palveluun, joten hän saa koodin millä voi kirjautua arvoimaan opinnäytetyötä.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-
-
-### Mahdolliset käyttäjätarinat (User Storys)
-
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+## Käyttönäkymä
+![](http://i.imgur.com/iVwYR9O.png)
 
 
-### Ominaisuuteen liittyvät toiminnalliset vaatimukset
-
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
-
-### Ominaisuuuteen liittyävät testitapaukset
-
-| Testi  | Testin lähde  | Kuka vastaa  |
-|:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
-| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
-| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-
-
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+## Vaatimukset
+* Koodillä pitää pystyä jatkamaan mihin jäi jos lopettaa arvoinnin kesken
+* Koodin pitää olla tarpeeksi hankala jotta sitä ei voi "arvata"
+* Koodien täytyy vanhentua tietyn ajan kuluttua
