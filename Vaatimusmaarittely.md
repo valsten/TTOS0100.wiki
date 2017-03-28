@@ -81,11 +81,11 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Englanninkielinen käyttöliittymä](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-1) | | |
-| [Helppokäyttöisyys](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-2) | | |
-| [Värisokeille ystävällinen](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-3) | | |
+| Ominaisuus |
+| :-: |
+| [Englanninkielinen käyttöliittymä](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-1) |
+| [Arviointi ilman kirjautumista](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-2) |
+| [Värisokeille ystävällinen](https://github.com/valsten/TTOS0100/wiki/Ominaisuus-3) |
 
 
 
