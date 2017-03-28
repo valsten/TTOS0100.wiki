@@ -85,7 +85,15 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ## Use Case
 
-peppu
+#Opinnäytetyön pallottelu
+
+![](http://i.imgur.com/H6qhilq.png)
+
+
+#Opinnäytetyön arvointi
+
+![](http://i.imgur.com/IstKKIP.png)
+
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
