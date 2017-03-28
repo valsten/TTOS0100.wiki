@@ -37,12 +37,12 @@ Opiskelija lataa oman opinnäytetyönsä ohjelmaan. Opettajaohjaajat näkevät o
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-*[Profiili 1](Asiakasprofiili-1)
-*[Profiili 2](Asiakasprofiili-2)
-*[Profiili 3](Asiakasprofiili-3)
-*[Profiili 4](Asiakasprofiili-4)
-*[Profiili 5](Asiakasprofiili-5)
-*[Profiili 6](Asiakasprofiili-6)
+* [Profiili 1](Asiakasprofiili-1)
+* [Profiili 2](Asiakasprofiili-2)
+* [Profiili 3](Asiakasprofiili-3)
+* [Profiili 4](Asiakasprofiili-4)
+* [Profiili 5](Asiakasprofiili-5)
+* [Profiili 6](Asiakasprofiili-6)
 
 **1. Opettajaohjaaja & 2. Opettajaohjaaja**
 
