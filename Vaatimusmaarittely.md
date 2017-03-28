@@ -73,6 +73,7 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ![](http://i.imgur.com/sq7wPm6.png)
 
+----------
 
 ![](http://i.imgur.com/BFOstLl.png)
 
