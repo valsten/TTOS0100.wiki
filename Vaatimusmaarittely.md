@@ -85,12 +85,12 @@ Ulkopuolinen tekijä joka mahdollisesti yrittää hajoittaa/käyttää ohjelmaa 
 
 ## Use Case
 
-#Opinnäytetyön pallottelu
+### Opinnäytetyön pallottelu
 
 ![](http://i.imgur.com/H6qhilq.png)
 
 
-#Opinnäytetyön arvointi
+### Opinnäytetyön arvointi
 
 ![](http://i.imgur.com/IstKKIP.png)
 
