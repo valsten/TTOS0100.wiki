@@ -1,7 +1,5 @@
 # Profiili 6
 
-Keksi näitä lisää!
-
 ![](http://i.imgur.com/YXxDt6K.png)
 
   * Juuso Jokunen
